@@ -41,7 +41,7 @@ function TopStories() {
       <React.Fragment>
         <h1>Top Stories</h1>
         <ul>
-          {TopStories.map((article, index) =>
+          {topStories.map((article, index) =>
             <li key={index}>
               <h3>{article.title}</h3>
               <p>{article.abstract}</p>
